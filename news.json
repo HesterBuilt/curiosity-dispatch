@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-15T14:00:03.387251+00:00",
+  "updated": "2026-12-16T08:39:03.030584+00:00",
   "stories": [
+    {
+      "title": "The Evolution of Gene Therapy: From Lab Vectors to Lifesavers - The Scientist",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVktRUHVCdmtEaGhKeXQ3NWFfa3p6T05STHg4dmpXbFFITnNybmo5Mk1hU3pQaUJxVjZkS2xrOTdHbjluM1lTS1RfYXZkMU45aVBXcV9jM2lCQzg4ZmRQbDE2NDlwZ25xeGJBekNjX3BqRXR6LWhoZWptRFVMQ1pFRklpX094UUxFQ3ZUYjBxZ1o0MUxwVDdkZkVWM08?oc=5",
+      "category": "Medical Frontiers",
+      "source": "The Scientist",
+      "date": "2026-12-16T05:33:58+00:00"
+    },
+    {
+      "title": "JonBenet Ramsey Case Awaits New DNA Testing Breakthrough - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0c2Y1a3NQNGlNS2dua0ZlaGg0MDVPb29RY2ZPcTlxa3pNQmdXdzlTYWtoOExLcjg4eWpvMkJnT05SYm1lMUxDWVdYbUlldFZCdkdMTmQzc3JkRjVkcjF3?oc=5",
+      "category": "Dark & Fascinating",
+      "source": "cwibc.co.id",
+      "date": "2026-12-16T03:05:12+00:00"
+    },
+    {
+      "title": "DNA Genealogy Offers New Hope in JonBenet Ramsey Murder Case - BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HdWlqN2dIQWtoUmV2ZVRBRlBoZG5nQURkUUx3aHFUZTNSSVlHcUIwYmVhZ0lKcXJMUGVqa0lMTUJoN20tODZDTlFjeWJEN1I4R2JlSUxiaS1QaUJJalRDZ1hDd2pCM2xTVm14dURn?oc=5",
+      "category": "Dark & Fascinating",
+      "source": "BeritaJejaring.co.id",
+      "date": "2026-12-16T02:57:44+00:00"
+    },
+    {
+      "title": "One of The World's Weirdest Creatures Just Got Even Weirder - ScienceAlert",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDk0SHRUYVZPUXpIMHF1SWRqSVZLYVBZazR4RlBSOU5zOE1oLUEwWU1NWFFPRDlGLTJ5NWowM1Vpb0ZRNE1UWm5lUHpMWkc0WHZBZXowYmtFN3U3YWZhY05hcWFWSS10RFFWTGVTVE5vX3IwLTkydHdYMTgzMWw2SVFPVnFpWWVaRmFPbWVWNEZFX2RIejNUaGtsU1UxeVhOOTJ4UEl1QTVtTnFXSFpHM3hydTJYZ1Z0RkZvaTZhWF80cHozb0JjYjZ2RzFkMXhJdzNiTA?oc=5",
+      "category": "Wait, That’s Real?",
+      "source": "ScienceAlert",
+      "date": "2026-12-16T00:41:07+00:00"
+    },
+    {
+      "title": "The Albuquerque Jane Doe - Vocal",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtM014bjJzckxqVUZURjlNbExhN2lwdVoxR28zb2ppSFVvS0hxUEFtdjU2SzhwTWhoRmthdXpDV3NRLWtRQllvTFZmemx2Y2FGMjRSN3VvMVlZdTlOeHVqaGxyTQ?oc=5",
+      "category": "Dark & Fascinating",
+      "source": "Vocal",
+      "date": "2026-12-15T19:58:28+00:00"
+    },
+    {
+      "title": "Patient-derived cancer models mimicked clinical trial drug responses - Drug Discovery News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjFGNWctUVBVUTB6Tk1YT3lYRzRMVWFuaGlhcnVQU3NxR1pzSWpOd1Jla3o2UkVTekNuSS1WeXl3RXYzY2Q2SzVWX2xPNHdpQURiQzRsWVFRZjRyS0w5Y0VGMUNaMjRNNGszMXZ0SkxCVlA0N3V5Q1U1akdQR3RPR0w5UWZ2UXI1QzQ2R3RvajhYZG50V3hqVjBqRnIxaGVTWE9IamVEMXprWWR2?oc=5",
+      "category": "Medical Frontiers",
+      "source": "Drug Discovery News",
+      "date": "2026-12-15T18:21:21+00:00"
+    },
+    {
+      "title": "New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5",
+      "category": "Medical Frontiers",
+      "source": "Mount Sinai",
+      "date": "2026-12-15T16:54:57+00:00"
+    },
     {
       "title": "This bizarre snail has been rocking the same hairdo for 99 million years - Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lLWhJQzB5Z2RoVE1TUVFZcHhNX1huR3M1b1ZPei1zazM3Rkw2clhydE12RW1LMm1lc1kyMDczVHdVMkpINUg2UFgxeExPZlFIQVNQM0hoejhubUhkczZyNU1ZangzT1pJel9ma2QwUQ?oc=5",
@@ -23,6 +72,13 @@
       "date": "2026-12-15T03:37:09+00:00"
     },
     {
+      "title": "Jordan Porter Trial: Crash photos, driving history addressed on day 4 in trial of man accused of killing Garner family in crash - ABC11 News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc183eU5FdEM5QWc0S1dCcDhzLVJ6ZS1xT0dTT2xlR3JVWHFQM2NGaUc0SVRjVndLUWMtdURlcUxWT3YzdEVmYlhJVWh1YW52WDh3S09RVUQyRkdjU2ZtYUFXWFR6ZDJKRkFVSXdMcnBEeHYxS1NGdnlVeUZzc0VSRlhMYkg0bzdoMUVwWEZqV0F0elhwSXhjcFh2dXBiN25DN2haZVZkS1cySWVPOXpTZEx1Rms3bnpseVJuM29pR0NSZWEtQWpYUGVlRdIB0AFBVV95cUxQcE5tVjB4enhEWk5YTFY3U2pDNF9PVUlmeU5OSHdzWXNKY0hfMVlSZzZ0bXoyZElSV3hRRXJHNEdlUlQ2TGJTV2d1SXB5LU5QSlZiQ0xFSjYtMGJ4bWpOTXoxaHJXNDVoR2lzQmpscEhGc3A0Y0lSQzJYZUUxRURzd3NXeWZIMkhnZnlZNlc1U1FJaE8xVlNFeFhybUQtSzB5aVF0QzNxc2w2SjlwY1dOUVNFRTkwbl9PYm5JRVZUMTkzQnZDU2VldDFMaHlYa1Zk?oc=5",
+      "category": "Dark & Fascinating",
+      "source": "ABC11 News",
+      "date": "2026-12-14T23:34:52+00:00"
+    },
+    {
       "title": "The biggest animal research breakthroughs in 2026 - Understanding Animal Research",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkIwaVlVWmhhS083UF9VajMtRTNSdmdGSmItVThIa0lRbTFYay1OYzYtbXN3d1ZxRmlkeHNhRVU0WlRkMjc0QVVISjR6Zm9IRWtzcGZ2ZUJUSlVzZ2k5WlpJODIyS2d3TkxabzhqYlpRWHdfMHpncTFsanJ0dzNiRTFUYnptbXdNTW12al9tX2txQmxIUjM3Q1dxaHNIQV9sZ3NJ?oc=5",
       "category": "Medical Frontiers",
@@ -30,32 +86,25 @@
       "date": "2026-12-14T14:24:07+00:00"
     },
     {
+      "title": "The DNA Mystery Of 'Unknown Male 1' In The JonBenét Ramsey Case - Zoom TV",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQck1sNllTaGwwUVNhc3hJOFJ5Wl8yMjNLcFFpdnRfRi1QTklibnFfdTJCT3l6bWtVbGt6LTVMb2FYeERPdWZ3bEt5ZUdkUjNtckR3NFd4ZXdWLXlzLVZqeEFacTN0MUgwdjdUWUk1ckRCN1poMEdFVk5ycUhNLW1DajN4ZVc1N3JKM2FqWE5sOS1VNE5LUndXa2N3TUlHSEluSDZiWWtCMGJxdllrdW84OFF3?oc=5",
+      "category": "Dark & Fascinating",
+      "source": "Zoom TV",
+      "date": "2026-12-14T11:47:47+00:00"
+    },
+    {
+      "title": "Perumbavoor murder: Missing Odisha worker’s phone, strange lungi in pond deepen mystery - Onmanorama",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQallVUkl6YmlxZ3BDX0I2ZkZWbWYwSmstbFFmZmpoVUU1Q094X2FlaWpMMzZpRDJtdDVKc3Q3ckYxMS1XNWVHWndjQWdtTlBtcjZ4d21fbE5VTE82SlVBaUdHY1dYSWp2c1NXYjVyb0JOU1FRbHhndGRrbURZa1JCNXg1OWJ5TU5jY3lkckFDSUZVLXRxMXVsSmF2U1F6MUNra1lQdnlZdDBrc0dfMzh4VkktWFZ2dWhVY2ZEUWRYQ0tyTEtvaEI0MHl6ZTRSWUZVbHU2Q3NxY29tbUJvaUVON2FxNXk5QTJXQ2F3dndpd3FTRXhETzR1R0IzNm5rdlRBaVdr?oc=5",
+      "category": "Dark & Fascinating",
+      "source": "Onmanorama",
+      "date": "2026-12-14T10:03:14+00:00"
+    },
+    {
       "title": "5 Great Horror Movies That Are Actually Sci-Fi Stories In Disguise - BGR",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tVlExaXU5LWpyZnFlNFR2VXZ6RWlMcGNlczdqRWtqXzZMMnlFTk93OEpDQnBoM2ZWZzJKMlJKdlg1cUxBbEtWQzVCRUtHVkxIVmxfYWt5VEpzQlRvbURJZ2VVYlVtX1Z6VWxkZHhOSnp0ekpEcWpQVVROeXk?oc=5",
       "category": "Wait, That’s Real?",
       "source": "BGR",
       "date": "2026-12-14T00:17:00+00:00"
-    },
-    {
-      "title": "Nearly 200 years ago, San artists in South Africa painted a strange tusked beast. It may be a creature science only described a decade later, from fossils - Futura, le média qui explore le monde",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNldZWThFalMwckUxMUJtTHcwbWJhNTROcHVGOFdIMDZPT3lpZ2Q0X0xPd3YxVTNxMHpFVm4yaGg1amJLODRjd1lVeWo1emdRdW5ibEVzcFZvYkNpdUtiWUZsSVpPQ0htR3RIYTVlTk43QllxWHY5VFpHR3RET3V3MS1QSlcxSWp5YXR0VVZxc2dMOVJUMVRMQ0ZKQVdZS09qOE13UHQ0YVZ4cDlzcDlvNXpMeHlfLVd6cHR6NGtpemUyZHd4N2lpeHp6RmFZRmltdkhyWGNkU0ZRb29SWEh2NUJScThycDM0bUk5dmFuOFk2NXdtcTZnTzktWjFMeEJCanBnU3dIX0JxNU9WY2xmM19nMUZoaTlwZzJSQU9B?oc=5",
-      "category": "Wait, That’s Real?",
-      "source": "Futura, le média qui explore le monde",
-      "date": "2026-12-13T14:37:00+00:00"
-    },
-    {
-      "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results - STAT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEZFV1lkN0g1alZDdUxOa0xsRWNOY0FSMGExTVFmNkoyeG9RNjc5Q2ppZXA2MHk1RlB6NGkwLUlRTTdKcmtBU2x3TFNkUzBIek9UQ2Q0WmxZT003UnNMQTFlSE92NW13Q3JBWVUxYkI5M0VYTm83SUN4MWNwV1REQlR4eHRrZjdXbDhGSU9JRDdsRWM?oc=5",
-      "category": "Medical Frontiers",
-      "source": "STAT",
-      "date": "2026-12-12T15:03:51+00:00"
-    },
-    {
-      "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease - Genetic Engineering and Biotechnology News",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOTdoVllaU0xVVHNZejl6NXNKbFFxVkxDaUpUOUpsd2VZTkJrT3NwWlUwQkN2bVVVQTBiV09zZktLeEhEMkwwM3VsbVd2dnZpQzdYWU8wM2FoN2paX1ZFalpZOGwydlI2aXUzZnhHTjNYN2RVSFF0bWZDZGRGS3NTd3ROZTRhbk8teWxjWGk3dV9wSTVmLXdHb2haVGI4XzdHT2QtX1RMYjNzdzh2cUVHSDdFZy1vUlNmUkE1cnlVTXVzMERKOTFhU0pn?oc=5",
-      "category": "Medical Frontiers",
-      "source": "Genetic Engineering and Biotechnology News",
-      "date": "2026-12-12T15:00:05+00:00"
     },
     {
       "title": "The next Alzheimer's breakthroughs depend on early diagnosis, broader access to clinical trials - Medical Xpress",
@@ -107,6 +156,13 @@
       "date": "2026-12-10T16:40:14+00:00"
     },
     {
+      "title": "Cells with cancer-driving DNA circles adjust copy numbers to home in on growth ‘sweet spot’ - Stanford Medicine",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVjVtbV9PU0pBWGxlOGkxamFzT2YzMXRkcEQ2RjZnb0N5SWFxeTZRTlpHNldib1dnTTlKWURCY2IwWUx1MWE5NHl2QUpFWjI5UndmNEY4NEQ5Q2gzbHR6Q1I4MUFocW5HVkpydlpfR1JnX0hHMWlWYnpvOWF1WlBxUDVMLWdhSWpzRFFPb0l4bVdlT04zaTlQSm41Z25yMElZQVF1cXpCeDZvdkR5VFRHZWtqbTJIczQ?oc=5",
+      "category": "Medical Frontiers",
+      "source": "Stanford Medicine",
+      "date": "2026-12-10T15:43:51+00:00"
+    },
+    {
       "title": "India sows medical AI seeds, but foreign firms reap the IP harvest - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQemhWYWpaUlBIQk9hY1NuTGMtYUU2OUVSQ2toZV9uaFNmcTJGMjlXdGV3VXBtQ3ZBNW5jRFVpR1RHZmJUd2ZibnJmTHpLWHU2VEZKZFd3MkNBVnhxWGtZY2hxbEZJTEE4dHVTYnJScW9wQ3RHM3BkYlM3Y2JSWnJlNXU2X0EwRHJ3a2puQmR6cEJVZzk0MUFPdEF2djM3ZjZkYXFHZjgwaXY1OWRHNnp3bWJNYjVhZjBWRjhqaEItU3M4akR2d2JGUVBOMVh0QUhGT2h4cXlkR2VfdVVZQ29oaDJib9IB6AFBVV95cUxQZGFLNTVleDlEVHloV1NGLVEzNjNRbjNncmVfaUxPNjJfVll3RktJamdaenlPU1h5ZmtxNHdTVnZhbVQwdzYtYUFURzhlanpHdGwyd1NsMVBmUzRBQV84cTFxZHIyOF82OTkxSzdZeHR0OGh1eVFCQjc5SmpIZHJtVW82eVF2WmwtdUJPTDRzZ3A1QjdLWENlMjdUSXV3WTNzdHFsYnFyMmFRUWlRWWt5bzhDQ3hvOW1fNUJQSDZjVU5TSjF1Qmt0ZUhTZkVxTk9xOGZNYVg0Z3F4TzhkT2RwZHZDendpbkpI?oc=5",
       "category": "The Future Is Weird",
@@ -121,18 +177,11 @@
       "date": "2026-12-10T08:00:00+00:00"
     },
     {
-      "title": "Stanford researchers to present discoveries advancing the detection and treatment of blood cancers - Stanford Medicine",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVpBMnl1NmpWTmI3SE1INlFUMzgxekdueGwzNUhHNGZBdVhFTjZPS052XzNYcG40aUUwWVhPX0Z6RkdWT0wtUDdVZWtmOUhhTVRCWnFkdjVSV2ZMVlhsbHZzUVV0eGJlTlI5VDNDRzhKNmxTQlFRS09QN042N1pTZHdzYVlnUkJwRHp6Sl9aSThWY2U4c1NxZlgxQy1MN3BJQkdfU3dPQkJtY0UxcDU4a3h3?oc=5",
-      "category": "Medical Frontiers",
-      "source": "Stanford Medicine",
-      "date": "2026-12-10T02:53:17+00:00"
-    },
-    {
-      "title": "Illinois student noticed something unusual about a snake specimen collected in 1965. An investigation six - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPQjAwRHk5TXotX3FIYVdWWmQ1eUFrd3d3OHRuUFpGWFVMTGtSMnJPeWRjWENoQk1ON0VFQW1QMmVNY2VaS0hPekdDb1JfdnNHdVktcXBvTFo5ZUJNaEhKdXEtNEpPQi00OXZmVjVsTC1WbmZZUzdoMXpOMFNVd2F5YVF2SExYRy0tWGhiUzRQSEV6TlhaT0VsY0pqMnJaczlZVWRzeG1xVUVjd2lhUV9TTnprOV9VZHkyaDFjLVBTbFRnNUhINU1YTk9XRnBXWnMxdkRRdkVGbVJ6UjJMUlZhZ0pVM3p3S0R6cjJEUV8tYklCTjN4bHdJTTZ3dHp6NEl6dFhPRUFNQ2pmdGZJeklHVm1GTnh4dUU2NzllekxZVXQ4VlFvb3hNV3ItZWphZTNnenJCUzlrbUtRRXl2bjZ6MHBHcXhTcWpJUnJncGVR0gHTAkFVX3lxTE9NSmgtamRlTUo0SUpzeUYxUGNRQ1g3b0lOUEljWWdTSmtZbi1pTWtBcDJMaGJCMTNjcE0yeDJ2ZmtxNVRqUjVlZUtjcS1Ba043ZW1SVjBOTk1fbjNNUDMzVjB5c2FQUDY2NWxvYmw4d2xoME9qY2x5dTRHcGNyaG55ZU5YNkJJZWZkQlRHUFVQSVRNRWE4WDBubjgwSkFzVnZ5NUZXSDdRSS1HS05FdVhnVXN3XzFHYXpRY2s2OG55WVNjVWx0X0V3WENERllyNHBnV0FyN1R5Vy1tMDhkVVNWejZtd1ljWm1VV095WmpPdGRCR1VVTUd1dFlURUtyMC1qNlNSYzlFaEMwbjhhVWZfQ1ZHQWNmcno3Nk5hSDY1bmxPQ21LSnRsWm14cHBMUFFIWkptTjFvYVgzTEdMR25ESGhLTXQzRzQyQ2VwVnBKMGRDUQ?oc=5",
-      "category": "Wait, That’s Real?",
-      "source": "The Economic Times",
-      "date": "2026-12-09T19:38:13+00:00"
+      "title": "Grand jury dismissed in JonBenét Ramsey murder case - History.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0kyanNJM01ITmhkc2dXRkMzYWlnV0xEemdjY29mYW94THRZRWtXbmlOSndiT2QxQlVIMDVyRy1OUUlxNUFvcUpDeHNoTGNzWHcxUzloMmloTXdGanZVT0VxM25fcHhqWG5CUFFJVEU0QVV1cWlQZHJ1Mm1WcHRGSHhORGU1TC13NVRWUk9YSGhEbWg5eFpkVHRxZ0hqTktHOF9oclV6bVpMQQ?oc=5",
+      "category": "Dark & Fascinating",
+      "source": "History.com",
+      "date": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "Near-death experiences may follow a hidden geometry of space and motion - The Brighter Side of News",
@@ -177,17 +226,31 @@
       "date": "2026-12-08T09:00:00+00:00"
     },
     {
-      "title": "Sam Altman Says AI could bring humanity to the 'technological singularity': What it means and why it matters - Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSHlubk5YVHNYNzVqWkFITV9ZUGhPTnByLXdyZ0Mwa3JieVlLSUtFOWE1M0tQeFRnVE9mdjNOZ0xKVU1DRG1UbkhwNGlTVU9jVE5GTzJuZWIycDl5YnhCWTJTamQ3YldmcmN1THJBYTNQTjVYbG9KS2plZl9LMlUwRFF5NENfd0w0SjE2dzY1dTZRWGFSUjdWQzh4Y2d5QlNrZEhxUmtyTVN2NlFmeEdScGNkUUNWVHE3a3JlMUw4ZjJRX190MG9ldzJsZkNzZ0tFRkV6ZTRWVDdkWTEwQzhPUnowNURtZHh6c0p6OWx4anNULVBxR1ZOcXJmWQ?oc=5",
-      "category": "The Future Is Weird",
-      "source": "Education Times",
-      "date": "2026-12-07T10:23:00+00:00"
-    },
-    {
       "title": "Carolina, Emory to build world’s largest rare disease data resource - The University of North Carolina at Chapel Hill",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQczhQR0tlX2cxUnoyV0tCaFpEdnJnVW9VZk0yWWhzNElGYkF2SXJmZWZ3cHNNWXlrdkp1VlBRZi1nZWY2ZTJHdnhWWHNUSUY3TzBXb182YTBscnFIMlVGXzZFMmdYREFpV3JKaHZRMW1ZVlh2TDZBX2tCY29kbHJTblBEeWh1WnhGRlRpMjJZZGE3ZE5sR0syQkFST2FPeVBsSzRPb2Nn?oc=5",
       "category": "Medical Frontiers",
       "source": "The University of North Carolina at Chapel Hill",
+      "date": "2026-12-07T08:00:00+00:00"
+    },
+    {
+      "title": "America’s 5 Most Notorious Cold Cases | Jack the Ripper, JonBenét Ramsey, Lizzie Borden, & Black Dahlia - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUi0wdzQ3ckNNLUYyd1NWYlZpNFNsUkRUb0gwSEx5b0dvV191ajc2RTRhdFJsdGRLbXNybFc1MnRrcnZSLWRBbWJTWnZDeUgtaVlYZEM1dF90M040c3lxYTdZei1TSGtZNHNlS296U0hEdlVBdEt3LXU5c1M2VHMtTVVHTEVfbjVZNGtqZ3lJS0VmUVd5NUgwMTI2S0JxNjZkNEZ5Z3prUkhYNE50TXhWLXNWSExkNHBST2dBZUE4NA?oc=5",
+      "category": "Dark & Fascinating",
+      "source": "Britannica",
+      "date": "2026-12-07T08:00:00+00:00"
+    },
+    {
+      "title": "A fossil hunter found a strange creature in rock from an Ottawa building site by 1997, and scientists ide - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNY3VjU2dNbGVMMFB3Ri1jdEZZRXh4a01fVmF3aGhYTXlpX0hPdFpIWWUwMm1mVFdfWXRTZ3JyajQ4S0FmbEVBWl9yZXFZVWZUNGJYRnNXYU1uWTNndWMxYXFTYWdGTGNOMHpiRkFramJpTGlFODFhT0F1MEh1dDZXY3BoSTVSOHBsMlZSREI1NnFZZ0N4R3B6NDRYX0VzZWcwbEt1STJhcExEWm53by1FSDl5RDFNcU1mVllSbm4zUkd3TFBYVmJValpGc0RfaTVzTkdYQTRWVTk2Z2k3UEc2azdCaWpoYlZveGpTVlZRVjZYUTFkT1ZkUUhZRTdMVmY3b25WY1FHa0U4VF9Dc2FfTWRGRjVuZ19oMnhOUW1rbVJhRzR6ODVnYTlaMUNwLVVPV2ZrQjNSSlBqTlplbGRkbGJ3VExrdzM0Q1hCaFNINU1ZUdIB1wJBVV95cUxQUWg5WmZuZm54TTBUVDFTZUYxcWRaWlZ6OEVVM0U1S005THU3dGFtWUx6VU1iaEZRb3EteWtEWGNfNTh1cEkta3pCVjVfYmROYVM0bWlEUTdIUWt2WGdOT01yU2MtTndtWlpHVWsxa0dGcFlWTE9IeTFLSl85OHIxb3F3TzZTeWgzZlJ4N0QxT1RfSlpITTViR0ZfbThrNjhJdmJYS2w5R09EcHQzd0F1bTh4NjNCQ0VKUUUyNEg0eG9mQWVsTGFhTEg2cV8yZjlhc0JUNHdfMGVLeVhBdUxpX3M3ZjdLRzFmbHA3bVlfVC01LTMwTWpiZHRfQlgyLUZGUzVYOTlGZ1V4TUFUWDhzeGlGVmt0NjQ1OWtBcnFzRDhHMDR0ajZIbHR1ZnhlRXAtcWllUF9aTk1yeXZ2bEJOdlYtdUo4SEljWWM3WG5fSEY2NVltTko0?oc=5",
+      "category": "Wait, That’s Real?",
+      "source": "The Times of India",
+      "date": "2026-12-07T08:00:00+00:00"
+    },
+    {
+      "title": "This 79-mile Road Is One of the Country’s Most Scenic Drives—Passing Waterfalls, Mountain Views, and 1,000+ Alpine Lakes - Travel + Leisure",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40UkN3R0tVN0xXSHRjenUwdWdtMV9JdU5aSmZaaldnR1ZheFd2WndhMW5HaFVpUlBZYkFZT3Q0TEd6QWt0TkNZLUZkSHZ1RUhaci03V3gyVENEWVctd3pFdG1xQjFuOTlYVG1NQ1B5a05lSXhHWHJES3VRYTg?oc=5",
+      "category": "The Long Way Home",
+      "source": "Travel + Leisure",
       "date": "2026-12-07T08:00:00+00:00"
     },
     {
@@ -205,25 +268,18 @@
       "date": "2026-12-07T05:11:33+00:00"
     },
     {
-      "title": "FDA Approves Adding Durvalumab Immunotherapy To Prevent Stomach and Esophageal Cancer Recurrence - Memorial Sloan Kettering Cancer Center",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTHptR1N6RzZ1Q0QyWlRCekkxa2ZOVTR0UEVVNlF3YUpXZ0NVdm1qS21uNzZyWmE0RGNKOElyX3J5cXpKU2VjQUhtT2gtZGNRbzg0OE1CU21KVHVqVXBzZnhEbU9aMFlmYm4yb1hCOFZRVEFxc0hsVXFmZWlNdmY0UU9OS1Y4bDFENWFnVlIxaUFRWVYtNUlFNWlNeENNcTJEWU5FNTA5SXUyOS1HcVFaTnBtcFloT0RIeHQxYXFSZzJVaVRlS1VyWUVnOXltWkF2a3AtUExiX1Q?oc=5",
-      "category": "Medical Frontiers",
-      "source": "Memorial Sloan Kettering Cancer Center",
-      "date": "2026-12-07T05:00:00+00:00"
-    },
-    {
-      "title": "A fossil hunter found a strange creature in rock from an Ottawa building site by 1997, and scientists ide - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNY3VjU2dNbGVMMFB3Ri1jdEZZRXh4a01fVmF3aGhYTXlpX0hPdFpIWWUwMm1mVFdfWXRTZ3JyajQ4S0FmbEVBWl9yZXFZVWZUNGJYRnNXYU1uWTNndWMxYXFTYWdGTGNOMHpiRkFramJpTGlFODFhT0F1MEh1dDZXY3BoSTVSOHBsMlZSREI1NnFZZ0N4R3B6NDRYX0VzZWcwbEt1STJhcExEWm53by1FSDl5RDFNcU1mVllSbm4zUkd3TFBYVmJValpGc0RfaTVzTkdYQTRWVTk2Z2k3UEc2azdCaWpoYlZveGpTVlZRVjZYUTFkT1ZkUUhZRTdMVmY3b25WY1FHa0U4VF9Dc2FfTWRGRjVuZ19oMnhOUW1rbVJhRzR6ODVnYTlaMUNwLVVPV2ZrQjNSSlBqTlplbGRkbGJ3VExrdzM0Q1hCaFNINU1ZUdIB1wJBVV95cUxQUWg5WmZuZm54TTBUVDFTZUYxcWRaWlZ6OEVVM0U1S005THU3dGFtWUx6VU1iaEZRb3EteWtEWGNfNTh1cEkta3pCVjVfYmROYVM0bWlEUTdIUWt2WGdOT01yU2MtTndtWlpHVWsxa0dGcFlWTE9IeTFLSl85OHIxb3F3TzZTeWgzZlJ4N0QxT1RfSlpITTViR0ZfbThrNjhJdmJYS2w5R09EcHQzd0F1bTh4NjNCQ0VKUUUyNEg0eG9mQWVsTGFhTEg2cV8yZjlhc0JUNHdfMGVLeVhBdUxpX3M3ZjdLRzFmbHA3bVlfVC01LTMwTWpiZHRfQlgyLUZGUzVYOTlGZ1V4TUFUWDhzeGlGVmt0NjQ1OWtBcnFzRDhHMDR0ajZIbHR1ZnhlRXAtcWllUF9aTk1yeXZ2bEJOdlYtdUo4SEljWWM3WG5fSEY2NVltTko0?oc=5",
-      "category": "Wait, That’s Real?",
-      "source": "The Times of India",
-      "date": "2026-12-06T20:10:00+00:00"
-    },
-    {
       "title": "Rare Texas bison jump shows Southern Plains hunters drove herds off the same cliff for 3,000 years - Phys.org",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12bEs1MmgxZXBHaWNMb183OG1jYmpxQXdUUzdYazBMN1YtQkZKS2NyVDZDdjA4Y3lDRi01bDdQWGI1SFRWUVQ2S0ZCY21aQmU2MEFrZm5RX2d4T1RpR3J3d255NDRLSWF4UGhld3hZYzRGcGR3SGc?oc=5",
       "category": "Science & the Unexplained",
       "source": "Phys.org",
       "date": "2026-12-06T14:20:03+00:00"
+    },
+    {
+      "title": "Unmasking Crime: Your Weekly Guide to the Most Gripping True Crime Shows on TRUE CRIME - TV Mix",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83eExZMURDY05RYjdhal8yV3JhV3NzU3FsYWdFSi1feFFnQVZuQ0JEeXpIQl9mQTVoTjNfSkh5MlNrWWx2WjY0Vm5adWtpalJBemJwclZQcTJsakc4Y0g4ZURha3RLNUl4VFplV3hHM1FiaDA?oc=5",
+      "category": "Dark & Fascinating",
+      "source": "TV Mix",
+      "date": "2026-12-06T13:27:07+00:00"
     },
     {
       "title": "It's a fish, but not as we know it. With 3 extraordinarily long 'legs', it looks like it's walking on stilts – and would much rather stroll along the seabed than swim - BBC Wildlife Magazine",
@@ -247,39 +303,32 @@
       "date": "2026-12-04T08:00:00+00:00"
     },
     {
+      "title": "The Ultimate Georgia Travel Guide: Where to Go, What to See, and How to Get Around - Drift Travel Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnSldBLWQxOUVjMXJKQVcyMVd0Z3FHMGpmMzZNQVpqTXNWWW9OdklnMThfNTd3dTJWZHpteldwNlVRX09fVllNcUo0dEV0Ymt3aTA4MjY5ZlI0T2lES3ZGR1U0XzVxeVppbkHSAW9BVV95cUxNTHFCTzBMWVNRalJTaWZpWVFtVGhuVkg4amRLNHdkNGZNbHdEbUQ0c2pyVGlJS0gydGhxRFI0NjYtZERNMUJlSncwTTdibTk2aFBsUWVEOFNvZ3hKOXlSM0JGOEtWRWNURExWblhqMW8?oc=5",
+      "category": "The Long Way Home",
+      "source": "Drift Travel Magazine",
+      "date": "2026-12-03T22:39:28+00:00"
+    },
+    {
+      "title": "Stanford Cancer Institute and Eli Lilly Partner to Expand Access to Cancer Clinical Trials - Oncodaily",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XdVNyQUJndGJlci1naGk5bE05M3h0NHU5RU40dTkwODZHN183VDJSVVJEOXZwdUlQNEZGQ2lmOTlXM1VDMW4tY2RMRHFQWXB5cEJWUUthZjNhSk1VbkFmUzBRaGJjY3Z0S2Zv?oc=5",
+      "category": "Medical Frontiers",
+      "source": "Oncodaily",
+      "date": "2026-12-03T16:52:32+00:00"
+    },
+    {
+      "title": "Scientists Found Two Bizarre 'Armored' Creatures Living on an Underwater Mountain in the Atlantic Ocean - The Daily Galaxy",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTEJJaEpDU1diTzdmR2RNVllwYmtfOVhXbzcxa0pWRnJYbTRENlhvcWpRcHpwNVlTOFVYTFRSajYwcjd0UERIdi0yaFFqbml6VFhKRTE0M1FnT3N1dElxb3FLVHZwUy14dUdtNDBKWVRITW1IX2c4TTQxM2cyeXVWZ0pR?oc=5",
+      "category": "Science & the Unexplained",
+      "source": "The Daily Galaxy",
+      "date": "2026-12-03T15:45:00+00:00"
+    },
+    {
       "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces - Semiconductor Engineering",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN3pBVDExYTJMLWNWT0VhUjRUZFo2VGtoSm9WelFBdEt0WUpQbkhtRW94MXNwTk9wNGZGYkZUcnZuMmdSVzRYWFpBNG5Nd0NTMS15SWhadmNuanBQb0lkdVBuOHdJTGl0WjlIWUNRU0JFZTZKV0tSMjl5ZnJERjUzUmx4S0dQOXlfdTZtam1GdUVQUElqeFdjTVhHcHhSY0FTYkVj?oc=5",
       "category": "The Future Is Weird",
       "source": "Semiconductor Engineering",
       "date": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "title": "Eleven clinical trials that will shape medicine in 2027 - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oSW9UZzNSVUlzdFBXQlVRNlpDRDk0WXJVUzFGMW9ja2tQb1FiUDRucktCTUFIQUNjWWlYUUUzMHYwNVlGd2xBVkpDRmxnSnoyN1J6MGFoQk16T1FFOV9N?oc=5",
-      "category": "Medical Frontiers",
-      "source": "Nature",
-      "date": "2026-12-02T08:00:00+00:00"
-    },
-    {
-      "title": "This 36-mile Road Is One of the Country’s Most Scenic Drives—With Small Towns, Rugged Mountains, and Stunning Lake Views - Travel + Leisure",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHl3ZHE5cVk4ZEM2V25HRklIWnUyQ2pobGVCaGdDd2NWX3N2MU9WUl9oSzVKTEhJQjk0bWZyckdJQTlBNTRIQjRTWkZHQThHU1NvMko0UVAybWxTbXYzUzVIQUlMZFRnQjVfZXFYejN4OUphejUzZkhTT2xRempOLUhKd2ZTQQ?oc=5",
-      "category": "The Long Way Home",
-      "source": "Travel + Leisure",
-      "date": "2026-12-02T08:00:00+00:00"
-    },
-    {
-      "title": "The Best Winter Road Trips in the U.S. - AFAR",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ncm1adjNiOHF4MnNqQWNRQ2gzQmNucXNWQWhfbHR5eTRpd0tHcjZZc3d6dExSSEpDM1RsWGtFVV8zcHZ3MXhVZVdsa0stRkswdDVoNHk0blZqZi1XVl9SVmZR?oc=5",
-      "category": "The Long Way Home",
-      "source": "AFAR",
-      "date": "2026-12-02T08:00:00+00:00"
-    },
-    {
-      "title": "Haunted history tour tells St. Marys history - The Brunswick News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYV9kSWp2OWdHeUZUX0RTMTYtS1V6ZG9Hcmc4N2tTUEY3OXN0Z1I0RG53Wk1zSlE1emZWVU50WlUzbXBKUnBGeS14bmlzSElTdEtwUFdlNW1WMDhjQlpQU3dyUnpUbWQ1MVJVYkc4djVlYjNfb2dJM0w3Vm5JWVNyQlp0LTRoOTFPaWV6Z0VFUDhtZHRWbjVkUnlncmQyMkRnSkV2Wm82NDZwdFZYR28ydFRBaTNGdTJDTXpldmFzV3VFYVF2Z1V0M2JiX3g3ejZ0S2lFQQ?oc=5",
-      "category": "Beautifully Haunted",
-      "source": "The Brunswick News",
-      "date": "2026-12-02T08:00:00+00:00"
     }
   ]
 }
